@@ -1,6 +1,6 @@
 {
  "library": "繪畫素材庫",
- "character": "虛擬成年亞洲女性（約25歲外貌），黑色貼身吊帶背心、黑色貼身短褲；設定 34E-26-34、身高165cm、鞋碼34",
+ "character": "虛擬成年亞洲女性（約25歲外貌），黑色貼身吊帶背心、黑色貼身短褲；設定 34F-26-34、身高165cm、鞋碼34",
  "assumption": "用戶原文「下身黑色貼身短蜿」當作「短褲」處理",
  "records": [
   {
@@ -40,22 +40,22 @@
    "thumbnail": "thumbnails/hands_p1_2_pencil_鉛筆黑白掃描.jpg"
   },
   {
-   "file": "局部/01_局部_手部/姿勢1_正面張開手掌/hands_p1_3_color64_高對比64色.png",
+   "file": "局部/01_局部_手部/姿勢1_正面張開手掌/hands_p1_3_color16_高對比16色.png",
    "category": "局部",
    "region": "手部",
    "region_en": "hands",
    "pose_no": 1,
    "pose": "正面張開手掌",
-   "style": "高對比64色",
-   "style_id": "color64",
+   "style": "高對比16色",
+   "style_id": "color16",
    "width": 3840,
    "height": 2880,
    "mode": "P",
-   "colors": 64,
+   "colors": 16,
    "source_base": "_work/bases/hands_p1.jpg",
    "source_width": 1152,
    "source_height": 864,
-   "thumbnail": "thumbnails/hands_p1_3_color64_高對比64色.jpg"
+   "thumbnail": "thumbnails/hands_p1_3_color16_高對比16色.jpg"
   },
   {
    "file": "局部/01_局部_手部/姿勢1_正面張開手掌/hands_p1_4_photo4k_4K貼面像真.png",
@@ -112,22 +112,22 @@
    "thumbnail": "thumbnails/hands_p2_2_pencil_鉛筆黑白掃描.jpg"
   },
   {
-   "file": "局部/01_局部_手部/姿勢2_手背/hands_p2_3_color64_高對比64色.png",
+   "file": "局部/01_局部_手部/姿勢2_手背/hands_p2_3_color16_高對比16色.png",
    "category": "局部",
    "region": "手部",
    "region_en": "hands",
    "pose_no": 2,
    "pose": "手背",
-   "style": "高對比64色",
-   "style_id": "color64",
+   "style": "高對比16色",
+   "style_id": "color16",
    "width": 3840,
    "height": 2880,
    "mode": "P",
-   "colors": 64,
+   "colors": 16,
    "source_base": "_work/bases/hands_p2.jpg",
    "source_width": 1152,
    "source_height": 864,
-   "thumbnail": "thumbnails/hands_p2_3_color64_高對比64色.jpg"
+   "thumbnail": "thumbnails/hands_p2_3_color16_高對比16色.jpg"
   },
   {
    "file": "局部/01_局部_手部/姿勢2_手背/hands_p2_4_photo4k_4K貼面像真.png",
@@ -184,22 +184,22 @@
    "thumbnail": "thumbnails/hands_p3_2_pencil_鉛筆黑白掃描.jpg"
   },
   {
-   "file": "局部/01_局部_手部/姿勢3_握拳/hands_p3_3_color64_高對比64色.png",
+   "file": "局部/01_局部_手部/姿勢3_握拳/hands_p3_3_color16_高對比16色.png",
    "category": "局部",
    "region": "手部",
    "region_en": "hands",
    "pose_no": 3,
    "pose": "握拳",
-   "style": "高對比64色",
-   "style_id": "color64",
+   "style": "高對比16色",
+   "style_id": "color16",
    "width": 3840,
    "height": 2880,
    "mode": "P",
-   "colors": 64,
+   "colors": 16,
    "source_base": "_work/bases/hands_p3.jpg",
    "source_width": 1152,
    "source_height": 864,
-   "thumbnail": "thumbnails/hands_p3_3_color64_高對比64色.jpg"
+   "thumbnail": "thumbnails/hands_p3_3_color16_高對比16色.jpg"
   },
   {
    "file": "局部/01_局部_手部/姿勢3_握拳/hands_p3_4_photo4k_4K貼面像真.png",
@@ -256,22 +256,22 @@
    "thumbnail": "thumbnails/hands_p4_2_pencil_鉛筆黑白掃描.jpg"
   },
   {
-   "file": "局部/01_局部_手部/姿勢4_側面指向/hands_p4_3_color64_高對比64色.png",
+   "file": "局部/01_局部_手部/姿勢4_側面指向/hands_p4_3_color16_高對比16色.png",
    "category": "局部",
    "region": "手部",
    "region_en": "hands",
    "pose_no": 4,
    "pose": "側面指向",
-   "style": "高對比64色",
-   "style_id": "color64",
+   "style": "高對比16色",
+   "style_id": "color16",
    "width": 3840,
    "height": 2880,
    "mode": "P",
-   "colors": 64,
+   "colors": 16,
    "source_base": "_work/bases/hands_p4.jpg",
    "source_width": 1152,
    "source_height": 864,
-   "thumbnail": "thumbnails/hands_p4_3_color64_高對比64色.jpg"
+   "thumbnail": "thumbnails/hands_p4_3_color16_高對比16色.jpg"
   },
   {
    "file": "局部/01_局部_手部/姿勢4_側面指向/hands_p4_4_photo4k_4K貼面像真.png",
@@ -328,22 +328,22 @@
    "thumbnail": "thumbnails/hands_p5_2_pencil_鉛筆黑白掃描.jpg"
   },
   {
-   "file": "局部/01_局部_手部/姿勢5_側面雙手交握/hands_p5_3_color64_高對比64色.png",
+   "file": "局部/01_局部_手部/姿勢5_側面雙手交握/hands_p5_3_color16_高對比16色.png",
    "category": "局部",
    "region": "手部",
    "region_en": "hands",
    "pose_no": 5,
    "pose": "側面雙手交握",
-   "style": "高對比64色",
-   "style_id": "color64",
+   "style": "高對比16色",
+   "style_id": "color16",
    "width": 3840,
    "height": 2880,
    "mode": "P",
-   "colors": 64,
+   "colors": 16,
    "source_base": "_work/bases/hands_p5.jpg",
    "source_width": 1152,
    "source_height": 864,
-   "thumbnail": "thumbnails/hands_p5_3_color64_高對比64色.jpg"
+   "thumbnail": "thumbnails/hands_p5_3_color16_高對比16色.jpg"
   },
   {
    "file": "局部/01_局部_手部/姿勢5_側面雙手交握/hands_p5_4_photo4k_4K貼面像真.png",
@@ -400,22 +400,22 @@
    "thumbnail": "thumbnails/feet_p1_2_pencil_鉛筆黑白掃描.jpg"
   },
   {
-   "file": "局部/02_局部_足部/姿勢1_正面站立/feet_p1_3_color64_高對比64色.png",
+   "file": "局部/02_局部_足部/姿勢1_正面站立/feet_p1_3_color16_高對比16色.png",
    "category": "局部",
    "region": "足部",
    "region_en": "feet",
    "pose_no": 1,
    "pose": "正面站立",
-   "style": "高對比64色",
-   "style_id": "color64",
+   "style": "高對比16色",
+   "style_id": "color16",
    "width": 3840,
    "height": 2880,
    "mode": "P",
-   "colors": 64,
+   "colors": 16,
    "source_base": "_work/bases/feet_p1.jpg",
    "source_width": 1152,
    "source_height": 864,
-   "thumbnail": "thumbnails/feet_p1_3_color64_高對比64色.jpg"
+   "thumbnail": "thumbnails/feet_p1_3_color16_高對比16色.jpg"
   },
   {
    "file": "局部/02_局部_足部/姿勢1_正面站立/feet_p1_4_photo4k_4K貼面像真.png",
@@ -472,22 +472,22 @@
    "thumbnail": "thumbnails/feet_p2_2_pencil_鉛筆黑白掃描.jpg"
   },
   {
-   "file": "局部/02_局部_足部/姿勢2_側面站立/feet_p2_3_color64_高對比64色.png",
+   "file": "局部/02_局部_足部/姿勢2_側面站立/feet_p2_3_color16_高對比16色.png",
    "category": "局部",
    "region": "足部",
    "region_en": "feet",
    "pose_no": 2,
    "pose": "側面站立",
-   "style": "高對比64色",
-   "style_id": "color64",
+   "style": "高對比16色",
+   "style_id": "color16",
    "width": 3840,
    "height": 2880,
    "mode": "P",
-   "colors": 64,
+   "colors": 16,
    "source_base": "_work/bases/feet_p2.jpg",
    "source_width": 1152,
    "source_height": 864,
-   "thumbnail": "thumbnails/feet_p2_3_color64_高對比64色.jpg"
+   "thumbnail": "thumbnails/feet_p2_3_color16_高對比16色.jpg"
   },
   {
    "file": "局部/02_局部_足部/姿勢2_側面站立/feet_p2_4_photo4k_4K貼面像真.png",
@@ -544,22 +544,22 @@
    "thumbnail": "thumbnails/feet_p3_2_pencil_鉛筆黑白掃描.jpg"
   },
   {
-   "file": "局部/02_局部_足部/姿勢3_正面踮腳/feet_p3_3_color64_高對比64色.png",
+   "file": "局部/02_局部_足部/姿勢3_正面踮腳/feet_p3_3_color16_高對比16色.png",
    "category": "局部",
    "region": "足部",
    "region_en": "feet",
    "pose_no": 3,
    "pose": "正面踮腳",
-   "style": "高對比64色",
-   "style_id": "color64",
+   "style": "高對比16色",
+   "style_id": "color16",
    "width": 3840,
    "height": 2880,
    "mode": "P",
-   "colors": 64,
+   "colors": 16,
    "source_base": "_work/bases/feet_p3.jpg",
    "source_width": 1152,
    "source_height": 864,
-   "thumbnail": "thumbnails/feet_p3_3_color64_高對比64色.jpg"
+   "thumbnail": "thumbnails/feet_p3_3_color16_高對比16色.jpg"
   },
   {
    "file": "局部/02_局部_足部/姿勢3_正面踮腳/feet_p3_4_photo4k_4K貼面像真.png",
@@ -616,22 +616,22 @@
    "thumbnail": "thumbnails/feet_p4_2_pencil_鉛筆黑白掃描.jpg"
   },
   {
-   "file": "局部/02_局部_足部/姿勢4_背面（腳跟）/feet_p4_3_color64_高對比64色.png",
+   "file": "局部/02_局部_足部/姿勢4_背面（腳跟）/feet_p4_3_color16_高對比16色.png",
    "category": "局部",
    "region": "足部",
    "region_en": "feet",
    "pose_no": 4,
    "pose": "背面（腳跟）",
-   "style": "高對比64色",
-   "style_id": "color64",
+   "style": "高對比16色",
+   "style_id": "color16",
    "width": 3840,
    "height": 2880,
    "mode": "P",
-   "colors": 64,
+   "colors": 16,
    "source_base": "_work/bases/feet_p4.jpg",
    "source_width": 1152,
    "source_height": 864,
-   "thumbnail": "thumbnails/feet_p4_3_color64_高對比64色.jpg"
+   "thumbnail": "thumbnails/feet_p4_3_color16_高對比16色.jpg"
   },
   {
    "file": "局部/02_局部_足部/姿勢4_背面（腳跟）/feet_p4_4_photo4k_4K貼面像真.png",
@@ -688,22 +688,22 @@
    "thumbnail": "thumbnails/feet_p5_2_pencil_鉛筆黑白掃描.jpg"
   },
   {
-   "file": "局部/02_局部_足部/姿勢5_俯視雙腳/feet_p5_3_color64_高對比64色.png",
+   "file": "局部/02_局部_足部/姿勢5_俯視雙腳/feet_p5_3_color16_高對比16色.png",
    "category": "局部",
    "region": "足部",
    "region_en": "feet",
    "pose_no": 5,
    "pose": "俯視雙腳",
-   "style": "高對比64色",
-   "style_id": "color64",
+   "style": "高對比16色",
+   "style_id": "color16",
    "width": 3840,
    "height": 2880,
    "mode": "P",
-   "colors": 64,
+   "colors": 16,
    "source_base": "_work/bases/feet_p5.jpg",
    "source_width": 1152,
    "source_height": 864,
-   "thumbnail": "thumbnails/feet_p5_3_color64_高對比64色.jpg"
+   "thumbnail": "thumbnails/feet_p5_3_color16_高對比16色.jpg"
   },
   {
    "file": "局部/02_局部_足部/姿勢5_俯視雙腳/feet_p5_4_photo4k_4K貼面像真.png",
@@ -760,22 +760,22 @@
    "thumbnail": "thumbnails/feet_p6_2_pencil_鉛筆黑白掃描.jpg"
   },
   {
-   "file": "局部/02_局部_足部/姿勢6_腳趾特寫/feet_p6_3_color64_高對比64色.png",
+   "file": "局部/02_局部_足部/姿勢6_腳趾特寫/feet_p6_3_color16_高對比16色.png",
    "category": "局部",
    "region": "足部",
    "region_en": "feet",
    "pose_no": 6,
    "pose": "腳趾特寫",
-   "style": "高對比64色",
-   "style_id": "color64",
+   "style": "高對比16色",
+   "style_id": "color16",
    "width": 3840,
    "height": 2880,
    "mode": "P",
-   "colors": 64,
+   "colors": 16,
    "source_base": "_work/bases/feet_p6.jpg",
    "source_width": 1152,
    "source_height": 864,
-   "thumbnail": "thumbnails/feet_p6_3_color64_高對比64色.jpg"
+   "thumbnail": "thumbnails/feet_p6_3_color16_高對比16色.jpg"
   },
   {
    "file": "局部/02_局部_足部/姿勢6_腳趾特寫/feet_p6_4_photo4k_4K貼面像真.png",
@@ -832,22 +832,22 @@
    "thumbnail": "thumbnails/feet_p7_2_pencil_鉛筆黑白掃描.jpg"
   },
   {
-   "file": "局部/02_局部_足部/姿勢7_腳掌特寫/feet_p7_3_color64_高對比64色.png",
+   "file": "局部/02_局部_足部/姿勢7_腳掌特寫/feet_p7_3_color16_高對比16色.png",
    "category": "局部",
    "region": "足部",
    "region_en": "feet",
    "pose_no": 7,
    "pose": "腳掌特寫",
-   "style": "高對比64色",
-   "style_id": "color64",
+   "style": "高對比16色",
+   "style_id": "color16",
    "width": 3840,
    "height": 2880,
    "mode": "P",
-   "colors": 64,
+   "colors": 16,
    "source_base": "_work/bases/feet_p7.jpg",
    "source_width": 1152,
    "source_height": 864,
-   "thumbnail": "thumbnails/feet_p7_3_color64_高對比64色.jpg"
+   "thumbnail": "thumbnails/feet_p7_3_color16_高對比16色.jpg"
   },
   {
    "file": "局部/02_局部_足部/姿勢7_腳掌特寫/feet_p7_4_photo4k_4K貼面像真.png",
@@ -904,22 +904,22 @@
    "thumbnail": "thumbnails/feet_p8_2_pencil_鉛筆黑白掃描.jpg"
   },
   {
-   "file": "局部/02_局部_足部/姿勢8_屈曲腳趾（正面）/feet_p8_3_color64_高對比64色.png",
+   "file": "局部/02_局部_足部/姿勢8_屈曲腳趾（正面）/feet_p8_3_color16_高對比16色.png",
    "category": "局部",
    "region": "足部",
    "region_en": "feet",
    "pose_no": 8,
    "pose": "屈曲腳趾（正面）",
-   "style": "高對比64色",
-   "style_id": "color64",
+   "style": "高對比16色",
+   "style_id": "color16",
    "width": 3840,
    "height": 2880,
    "mode": "P",
-   "colors": 64,
+   "colors": 16,
    "source_base": "_work/bases/feet_p8.jpg",
    "source_width": 1152,
    "source_height": 864,
-   "thumbnail": "thumbnails/feet_p8_3_color64_高對比64色.jpg"
+   "thumbnail": "thumbnails/feet_p8_3_color16_高對比16色.jpg"
   },
   {
    "file": "局部/02_局部_足部/姿勢8_屈曲腳趾（正面）/feet_p8_4_photo4k_4K貼面像真.png",
@@ -976,22 +976,22 @@
    "thumbnail": "thumbnails/feet_p9_2_pencil_鉛筆黑白掃描.jpg"
   },
   {
-   "file": "局部/02_局部_足部/姿勢9_屈曲腳趾（側面）/feet_p9_3_color64_高對比64色.png",
+   "file": "局部/02_局部_足部/姿勢9_屈曲腳趾（側面）/feet_p9_3_color16_高對比16色.png",
    "category": "局部",
    "region": "足部",
    "region_en": "feet",
    "pose_no": 9,
    "pose": "屈曲腳趾（側面）",
-   "style": "高對比64色",
-   "style_id": "color64",
+   "style": "高對比16色",
+   "style_id": "color16",
    "width": 3840,
    "height": 2880,
    "mode": "P",
-   "colors": 64,
+   "colors": 16,
    "source_base": "_work/bases/feet_p9.jpg",
    "source_width": 1152,
    "source_height": 864,
-   "thumbnail": "thumbnails/feet_p9_3_color64_高對比64色.jpg"
+   "thumbnail": "thumbnails/feet_p9_3_color16_高對比16色.jpg"
   },
   {
    "file": "局部/02_局部_足部/姿勢9_屈曲腳趾（側面）/feet_p9_4_photo4k_4K貼面像真.png",
@@ -1048,22 +1048,22 @@
    "thumbnail": "thumbnails/feet_p10_2_pencil_鉛筆黑白掃描.jpg"
   },
   {
-   "file": "局部/02_局部_足部/姿勢10_屈曲腳掌/feet_p10_3_color64_高對比64色.png",
+   "file": "局部/02_局部_足部/姿勢10_屈曲腳掌/feet_p10_3_color16_高對比16色.png",
    "category": "局部",
    "region": "足部",
    "region_en": "feet",
    "pose_no": 10,
    "pose": "屈曲腳掌",
-   "style": "高對比64色",
-   "style_id": "color64",
+   "style": "高對比16色",
+   "style_id": "color16",
    "width": 3840,
    "height": 2880,
    "mode": "P",
-   "colors": 64,
+   "colors": 16,
    "source_base": "_work/bases/feet_p10.jpg",
    "source_width": 1152,
    "source_height": 864,
-   "thumbnail": "thumbnails/feet_p10_3_color64_高對比64色.jpg"
+   "thumbnail": "thumbnails/feet_p10_3_color16_高對比16色.jpg"
   },
   {
    "file": "局部/02_局部_足部/姿勢10_屈曲腳掌/feet_p10_4_photo4k_4K貼面像真.png",
@@ -1120,22 +1120,22 @@
    "thumbnail": "thumbnails/feet_p11_2_pencil_鉛筆黑白掃描.jpg"
   },
   {
-   "file": "局部/02_局部_足部/姿勢11_屈曲腳掌（側面）/feet_p11_3_color64_高對比64色.png",
+   "file": "局部/02_局部_足部/姿勢11_屈曲腳掌（側面）/feet_p11_3_color16_高對比16色.png",
    "category": "局部",
    "region": "足部",
    "region_en": "feet",
    "pose_no": 11,
    "pose": "屈曲腳掌（側面）",
-   "style": "高對比64色",
-   "style_id": "color64",
+   "style": "高對比16色",
+   "style_id": "color16",
    "width": 3840,
    "height": 2880,
    "mode": "P",
-   "colors": 64,
+   "colors": 16,
    "source_base": "_work/bases/feet_p11.jpg",
    "source_width": 1152,
    "source_height": 864,
-   "thumbnail": "thumbnails/feet_p11_3_color64_高對比64色.jpg"
+   "thumbnail": "thumbnails/feet_p11_3_color16_高對比16色.jpg"
   },
   {
    "file": "局部/02_局部_足部/姿勢11_屈曲腳掌（側面）/feet_p11_4_photo4k_4K貼面像真.png",
@@ -1192,22 +1192,22 @@
    "thumbnail": "thumbnails/feet_p12_2_pencil_鉛筆黑白掃描.jpg"
   },
   {
-   "file": "局部/02_局部_足部/姿勢12_雙腳腳底朝前（坐姿抬腿）/feet_p12_3_color64_高對比64色.png",
+   "file": "局部/02_局部_足部/姿勢12_雙腳腳底朝前（坐姿抬腿）/feet_p12_3_color16_高對比16色.png",
    "category": "局部",
    "region": "足部",
    "region_en": "feet",
    "pose_no": 12,
    "pose": "雙腳腳底朝前（坐姿抬腿）",
-   "style": "高對比64色",
-   "style_id": "color64",
+   "style": "高對比16色",
+   "style_id": "color16",
    "width": 3840,
    "height": 2880,
    "mode": "P",
-   "colors": 64,
+   "colors": 16,
    "source_base": "_work/bases/feet_p12.jpg",
    "source_width": 1152,
    "source_height": 864,
-   "thumbnail": "thumbnails/feet_p12_3_color64_高對比64色.jpg"
+   "thumbnail": "thumbnails/feet_p12_3_color16_高對比16色.jpg"
   },
   {
    "file": "局部/02_局部_足部/姿勢12_雙腳腳底朝前（坐姿抬腿）/feet_p12_4_photo4k_4K貼面像真.png",
@@ -1264,22 +1264,22 @@
    "thumbnail": "thumbnails/feet_p13_2_pencil_鉛筆黑白掃描.jpg"
   },
   {
-   "file": "局部/02_局部_足部/姿勢13_雙腳交疊（腳背與腳掌）/feet_p13_3_color64_高對比64色.png",
+   "file": "局部/02_局部_足部/姿勢13_雙腳交疊（腳背與腳掌）/feet_p13_3_color16_高對比16色.png",
    "category": "局部",
    "region": "足部",
    "region_en": "feet",
    "pose_no": 13,
    "pose": "雙腳交疊（腳背與腳掌）",
-   "style": "高對比64色",
-   "style_id": "color64",
+   "style": "高對比16色",
+   "style_id": "color16",
    "width": 3840,
    "height": 2880,
    "mode": "P",
-   "colors": 64,
+   "colors": 16,
    "source_base": "_work/bases/feet_p13.jpg",
    "source_width": 1152,
    "source_height": 864,
-   "thumbnail": "thumbnails/feet_p13_3_color64_高對比64色.jpg"
+   "thumbnail": "thumbnails/feet_p13_3_color16_高對比16色.jpg"
   },
   {
    "file": "局部/02_局部_足部/姿勢13_雙腳交疊（腳背與腳掌）/feet_p13_4_photo4k_4K貼面像真.png",
@@ -1336,22 +1336,22 @@
    "thumbnail": "thumbnails/feet_p14_2_pencil_鉛筆黑白掃描.jpg"
   },
   {
-   "file": "局部/02_局部_足部/姿勢14_側面雙腳（一上一下）/feet_p14_3_color64_高對比64色.png",
+   "file": "局部/02_局部_足部/姿勢14_側面雙腳（一上一下）/feet_p14_3_color16_高對比16色.png",
    "category": "局部",
    "region": "足部",
    "region_en": "feet",
    "pose_no": 14,
    "pose": "側面雙腳（一上一下）",
-   "style": "高對比64色",
-   "style_id": "color64",
+   "style": "高對比16色",
+   "style_id": "color16",
    "width": 3840,
    "height": 2880,
    "mode": "P",
-   "colors": 64,
+   "colors": 16,
    "source_base": "_work/bases/feet_p14.jpg",
    "source_width": 1152,
    "source_height": 864,
-   "thumbnail": "thumbnails/feet_p14_3_color64_高對比64色.jpg"
+   "thumbnail": "thumbnails/feet_p14_3_color16_高對比16色.jpg"
   },
   {
    "file": "局部/02_局部_足部/姿勢14_側面雙腳（一上一下）/feet_p14_4_photo4k_4K貼面像真.png",
@@ -1408,22 +1408,22 @@
    "thumbnail": "thumbnails/feet_p15_2_pencil_鉛筆黑白掃描.jpg"
   },
   {
-   "file": "局部/02_局部_足部/姿勢15_雙腳腳底朝前（躺姿）/feet_p15_3_color64_高對比64色.png",
+   "file": "局部/02_局部_足部/姿勢15_雙腳腳底朝前（躺姿）/feet_p15_3_color16_高對比16色.png",
    "category": "局部",
    "region": "足部",
    "region_en": "feet",
    "pose_no": 15,
    "pose": "雙腳腳底朝前（躺姿）",
-   "style": "高對比64色",
-   "style_id": "color64",
+   "style": "高對比16色",
+   "style_id": "color16",
    "width": 3840,
    "height": 2880,
    "mode": "P",
-   "colors": 64,
+   "colors": 16,
    "source_base": "_work/bases/feet_p15.jpg",
    "source_width": 1152,
    "source_height": 864,
-   "thumbnail": "thumbnails/feet_p15_3_color64_高對比64色.jpg"
+   "thumbnail": "thumbnails/feet_p15_3_color16_高對比16色.jpg"
   },
   {
    "file": "局部/02_局部_足部/姿勢15_雙腳腳底朝前（躺姿）/feet_p15_4_photo4k_4K貼面像真.png",
@@ -1480,22 +1480,22 @@
    "thumbnail": "thumbnails/head_p1_2_pencil_鉛筆黑白掃描.jpg"
   },
   {
-   "file": "局部/03_局部_頭部/姿勢1_正面/head_p1_3_color64_高對比64色.png",
+   "file": "局部/03_局部_頭部/姿勢1_正面/head_p1_3_color16_高對比16色.png",
    "category": "局部",
    "region": "頭部",
    "region_en": "head",
    "pose_no": 1,
    "pose": "正面",
-   "style": "高對比64色",
-   "style_id": "color64",
+   "style": "高對比16色",
+   "style_id": "color16",
    "width": 2880,
    "height": 3840,
    "mode": "P",
-   "colors": 64,
+   "colors": 16,
    "source_base": "_work/bases/head_p1.jpg",
    "source_width": 864,
    "source_height": 1152,
-   "thumbnail": "thumbnails/head_p1_3_color64_高對比64色.jpg"
+   "thumbnail": "thumbnails/head_p1_3_color16_高對比16色.jpg"
   },
   {
    "file": "局部/03_局部_頭部/姿勢1_正面/head_p1_4_photo4k_4K貼面像真.png",
@@ -1552,22 +1552,22 @@
    "thumbnail": "thumbnails/head_p2_2_pencil_鉛筆黑白掃描.jpg"
   },
   {
-   "file": "局部/03_局部_頭部/姿勢2_四分之三側/head_p2_3_color64_高對比64色.png",
+   "file": "局部/03_局部_頭部/姿勢2_四分之三側/head_p2_3_color16_高對比16色.png",
    "category": "局部",
    "region": "頭部",
    "region_en": "head",
    "pose_no": 2,
    "pose": "四分之三側",
-   "style": "高對比64色",
-   "style_id": "color64",
+   "style": "高對比16色",
+   "style_id": "color16",
    "width": 2880,
    "height": 3840,
    "mode": "P",
-   "colors": 64,
+   "colors": 16,
    "source_base": "_work/bases/head_p2.jpg",
    "source_width": 864,
    "source_height": 1152,
-   "thumbnail": "thumbnails/head_p2_3_color64_高對比64色.jpg"
+   "thumbnail": "thumbnails/head_p2_3_color16_高對比16色.jpg"
   },
   {
    "file": "局部/03_局部_頭部/姿勢2_四分之三側/head_p2_4_photo4k_4K貼面像真.png",
@@ -1624,22 +1624,22 @@
    "thumbnail": "thumbnails/head_p3_2_pencil_鉛筆黑白掃描.jpg"
   },
   {
-   "file": "局部/03_局部_頭部/姿勢3_側面/head_p3_3_color64_高對比64色.png",
+   "file": "局部/03_局部_頭部/姿勢3_側面/head_p3_3_color16_高對比16色.png",
    "category": "局部",
    "region": "頭部",
    "region_en": "head",
    "pose_no": 3,
    "pose": "側面",
-   "style": "高對比64色",
-   "style_id": "color64",
+   "style": "高對比16色",
+   "style_id": "color16",
    "width": 2880,
    "height": 3840,
    "mode": "P",
-   "colors": 64,
+   "colors": 16,
    "source_base": "_work/bases/head_p3.jpg",
    "source_width": 864,
    "source_height": 1152,
-   "thumbnail": "thumbnails/head_p3_3_color64_高對比64色.jpg"
+   "thumbnail": "thumbnails/head_p3_3_color16_高對比16色.jpg"
   },
   {
    "file": "局部/03_局部_頭部/姿勢3_側面/head_p3_4_photo4k_4K貼面像真.png",
@@ -1696,22 +1696,22 @@
    "thumbnail": "thumbnails/head_p4_2_pencil_鉛筆黑白掃描.jpg"
   },
   {
-   "file": "局部/03_局部_頭部/姿勢4_背面/head_p4_3_color64_高對比64色.png",
+   "file": "局部/03_局部_頭部/姿勢4_背面/head_p4_3_color16_高對比16色.png",
    "category": "局部",
    "region": "頭部",
    "region_en": "head",
    "pose_no": 4,
    "pose": "背面",
-   "style": "高對比64色",
-   "style_id": "color64",
+   "style": "高對比16色",
+   "style_id": "color16",
    "width": 2880,
    "height": 3840,
    "mode": "P",
-   "colors": 64,
+   "colors": 16,
    "source_base": "_work/bases/head_p4.jpg",
    "source_width": 864,
    "source_height": 1152,
-   "thumbnail": "thumbnails/head_p4_3_color64_高對比64色.jpg"
+   "thumbnail": "thumbnails/head_p4_3_color16_高對比16色.jpg"
   },
   {
    "file": "局部/03_局部_頭部/姿勢4_背面/head_p4_4_photo4k_4K貼面像真.png",
@@ -1768,22 +1768,22 @@
    "thumbnail": "thumbnails/head_p5_2_pencil_鉛筆黑白掃描.jpg"
   },
   {
-   "file": "局部/03_局部_頭部/姿勢5_四分之三側微仰/head_p5_3_color64_高對比64色.png",
+   "file": "局部/03_局部_頭部/姿勢5_四分之三側微仰/head_p5_3_color16_高對比16色.png",
    "category": "局部",
    "region": "頭部",
    "region_en": "head",
    "pose_no": 5,
    "pose": "四分之三側微仰",
-   "style": "高對比64色",
-   "style_id": "color64",
+   "style": "高對比16色",
+   "style_id": "color16",
    "width": 2880,
    "height": 3840,
    "mode": "P",
-   "colors": 64,
+   "colors": 16,
    "source_base": "_work/bases/head_p5.jpg",
    "source_width": 864,
    "source_height": 1152,
-   "thumbnail": "thumbnails/head_p5_3_color64_高對比64色.jpg"
+   "thumbnail": "thumbnails/head_p5_3_color16_高對比16色.jpg"
   },
   {
    "file": "局部/03_局部_頭部/姿勢5_四分之三側微仰/head_p5_4_photo4k_4K貼面像真.png",
@@ -1840,22 +1840,22 @@
    "thumbnail": "thumbnails/utorso_p1_2_pencil_鉛筆黑白掃描.jpg"
   },
   {
-   "file": "局部/04_局部_上軀幹/姿勢1_正面/utorso_p1_3_color64_高對比64色.png",
+   "file": "局部/04_局部_上軀幹/姿勢1_正面/utorso_p1_3_color16_高對比16色.png",
    "category": "局部",
    "region": "上軀幹",
    "region_en": "upper_torso",
    "pose_no": 1,
    "pose": "正面",
-   "style": "高對比64色",
-   "style_id": "color64",
+   "style": "高對比16色",
+   "style_id": "color16",
    "width": 2880,
    "height": 3840,
    "mode": "P",
-   "colors": 64,
+   "colors": 16,
    "source_base": "_work/bases/utorso_p1.jpg",
    "source_width": 864,
    "source_height": 1152,
-   "thumbnail": "thumbnails/utorso_p1_3_color64_高對比64色.jpg"
+   "thumbnail": "thumbnails/utorso_p1_3_color16_高對比16色.jpg"
   },
   {
    "file": "局部/04_局部_上軀幹/姿勢1_正面/utorso_p1_4_photo4k_4K貼面像真.png",
@@ -1912,22 +1912,22 @@
    "thumbnail": "thumbnails/utorso_p2_2_pencil_鉛筆黑白掃描.jpg"
   },
   {
-   "file": "局部/04_局部_上軀幹/姿勢2_四分之三側/utorso_p2_3_color64_高對比64色.png",
+   "file": "局部/04_局部_上軀幹/姿勢2_四分之三側/utorso_p2_3_color16_高對比16色.png",
    "category": "局部",
    "region": "上軀幹",
    "region_en": "upper_torso",
    "pose_no": 2,
    "pose": "四分之三側",
-   "style": "高對比64色",
-   "style_id": "color64",
+   "style": "高對比16色",
+   "style_id": "color16",
    "width": 2880,
    "height": 3840,
    "mode": "P",
-   "colors": 64,
+   "colors": 16,
    "source_base": "_work/bases/utorso_p2.jpg",
    "source_width": 864,
    "source_height": 1152,
-   "thumbnail": "thumbnails/utorso_p2_3_color64_高對比64色.jpg"
+   "thumbnail": "thumbnails/utorso_p2_3_color16_高對比16色.jpg"
   },
   {
    "file": "局部/04_局部_上軀幹/姿勢2_四分之三側/utorso_p2_4_photo4k_4K貼面像真.png",
@@ -1984,22 +1984,22 @@
    "thumbnail": "thumbnails/utorso_p3_2_pencil_鉛筆黑白掃描.jpg"
   },
   {
-   "file": "局部/04_局部_上軀幹/姿勢3_側面/utorso_p3_3_color64_高對比64色.png",
+   "file": "局部/04_局部_上軀幹/姿勢3_側面/utorso_p3_3_color16_高對比16色.png",
    "category": "局部",
    "region": "上軀幹",
    "region_en": "upper_torso",
    "pose_no": 3,
    "pose": "側面",
-   "style": "高對比64色",
-   "style_id": "color64",
+   "style": "高對比16色",
+   "style_id": "color16",
    "width": 2880,
    "height": 3840,
    "mode": "P",
-   "colors": 64,
+   "colors": 16,
    "source_base": "_work/bases/utorso_p3.jpg",
    "source_width": 864,
    "source_height": 1152,
-   "thumbnail": "thumbnails/utorso_p3_3_color64_高對比64色.jpg"
+   "thumbnail": "thumbnails/utorso_p3_3_color16_高對比16色.jpg"
   },
   {
    "file": "局部/04_局部_上軀幹/姿勢3_側面/utorso_p3_4_photo4k_4K貼面像真.png",
@@ -2056,22 +2056,22 @@
    "thumbnail": "thumbnails/utorso_p4_2_pencil_鉛筆黑白掃描.jpg"
   },
   {
-   "file": "局部/04_局部_上軀幹/姿勢4_背面/utorso_p4_3_color64_高對比64色.png",
+   "file": "局部/04_局部_上軀幹/姿勢4_背面/utorso_p4_3_color16_高對比16色.png",
    "category": "局部",
    "region": "上軀幹",
    "region_en": "upper_torso",
    "pose_no": 4,
    "pose": "背面",
-   "style": "高對比64色",
-   "style_id": "color64",
+   "style": "高對比16色",
+   "style_id": "color16",
    "width": 2880,
    "height": 3840,
    "mode": "P",
-   "colors": 64,
+   "colors": 16,
    "source_base": "_work/bases/utorso_p4.jpg",
    "source_width": 864,
    "source_height": 1152,
-   "thumbnail": "thumbnails/utorso_p4_3_color64_高對比64色.jpg"
+   "thumbnail": "thumbnails/utorso_p4_3_color16_高對比16色.jpg"
   },
   {
    "file": "局部/04_局部_上軀幹/姿勢4_背面/utorso_p4_4_photo4k_4K貼面像真.png",
@@ -2128,22 +2128,22 @@
    "thumbnail": "thumbnails/utorso_p5_2_pencil_鉛筆黑白掃描.jpg"
   },
   {
-   "file": "局部/04_局部_上軀幹/姿勢5_雙手置於頭後/utorso_p5_3_color64_高對比64色.png",
+   "file": "局部/04_局部_上軀幹/姿勢5_雙手置於頭後/utorso_p5_3_color16_高對比16色.png",
    "category": "局部",
    "region": "上軀幹",
    "region_en": "upper_torso",
    "pose_no": 5,
    "pose": "雙手置於頭後",
-   "style": "高對比64色",
-   "style_id": "color64",
+   "style": "高對比16色",
+   "style_id": "color16",
    "width": 2880,
    "height": 3840,
    "mode": "P",
-   "colors": 64,
+   "colors": 16,
    "source_base": "_work/bases/utorso_p5.jpg",
    "source_width": 864,
    "source_height": 1152,
-   "thumbnail": "thumbnails/utorso_p5_3_color64_高對比64色.jpg"
+   "thumbnail": "thumbnails/utorso_p5_3_color16_高對比16色.jpg"
   },
   {
    "file": "局部/04_局部_上軀幹/姿勢5_雙手置於頭後/utorso_p5_4_photo4k_4K貼面像真.png",
@@ -2200,22 +2200,22 @@
    "thumbnail": "thumbnails/ltorso_p1_2_pencil_鉛筆黑白掃描.jpg"
   },
   {
-   "file": "局部/05_局部_下軀幹/姿勢1_正面/ltorso_p1_3_color64_高對比64色.png",
+   "file": "局部/05_局部_下軀幹/姿勢1_正面/ltorso_p1_3_color16_高對比16色.png",
    "category": "局部",
    "region": "下軀幹",
    "region_en": "lower_torso",
    "pose_no": 1,
    "pose": "正面",
-   "style": "高對比64色",
-   "style_id": "color64",
+   "style": "高對比16色",
+   "style_id": "color16",
    "width": 2880,
    "height": 3840,
    "mode": "P",
-   "colors": 64,
+   "colors": 16,
    "source_base": "_work/bases/ltorso_p1.jpg",
    "source_width": 864,
    "source_height": 1152,
-   "thumbnail": "thumbnails/ltorso_p1_3_color64_高對比64色.jpg"
+   "thumbnail": "thumbnails/ltorso_p1_3_color16_高對比16色.jpg"
   },
   {
    "file": "局部/05_局部_下軀幹/姿勢1_正面/ltorso_p1_4_photo4k_4K貼面像真.png",
@@ -2272,22 +2272,22 @@
    "thumbnail": "thumbnails/ltorso_p2_2_pencil_鉛筆黑白掃描.jpg"
   },
   {
-   "file": "局部/05_局部_下軀幹/姿勢2_四分之三側/ltorso_p2_3_color64_高對比64色.png",
+   "file": "局部/05_局部_下軀幹/姿勢2_四分之三側/ltorso_p2_3_color16_高對比16色.png",
    "category": "局部",
    "region": "下軀幹",
    "region_en": "lower_torso",
    "pose_no": 2,
    "pose": "四分之三側",
-   "style": "高對比64色",
-   "style_id": "color64",
+   "style": "高對比16色",
+   "style_id": "color16",
    "width": 2880,
    "height": 3840,
    "mode": "P",
-   "colors": 64,
+   "colors": 16,
    "source_base": "_work/bases/ltorso_p2.jpg",
    "source_width": 864,
    "source_height": 1152,
-   "thumbnail": "thumbnails/ltorso_p2_3_color64_高對比64色.jpg"
+   "thumbnail": "thumbnails/ltorso_p2_3_color16_高對比16色.jpg"
   },
   {
    "file": "局部/05_局部_下軀幹/姿勢2_四分之三側/ltorso_p2_4_photo4k_4K貼面像真.png",
@@ -2344,22 +2344,22 @@
    "thumbnail": "thumbnails/ltorso_p3_2_pencil_鉛筆黑白掃描.jpg"
   },
   {
-   "file": "局部/05_局部_下軀幹/姿勢3_側面/ltorso_p3_3_color64_高對比64色.png",
+   "file": "局部/05_局部_下軀幹/姿勢3_側面/ltorso_p3_3_color16_高對比16色.png",
    "category": "局部",
    "region": "下軀幹",
    "region_en": "lower_torso",
    "pose_no": 3,
    "pose": "側面",
-   "style": "高對比64色",
-   "style_id": "color64",
+   "style": "高對比16色",
+   "style_id": "color16",
    "width": 2880,
    "height": 3840,
    "mode": "P",
-   "colors": 64,
+   "colors": 16,
    "source_base": "_work/bases/ltorso_p3.jpg",
    "source_width": 864,
    "source_height": 1152,
-   "thumbnail": "thumbnails/ltorso_p3_3_color64_高對比64色.jpg"
+   "thumbnail": "thumbnails/ltorso_p3_3_color16_高對比16色.jpg"
   },
   {
    "file": "局部/05_局部_下軀幹/姿勢3_側面/ltorso_p3_4_photo4k_4K貼面像真.png",
@@ -2416,22 +2416,22 @@
    "thumbnail": "thumbnails/ltorso_p4_2_pencil_鉛筆黑白掃描.jpg"
   },
   {
-   "file": "局部/05_局部_下軀幹/姿勢4_背面/ltorso_p4_3_color64_高對比64色.png",
+   "file": "局部/05_局部_下軀幹/姿勢4_背面/ltorso_p4_3_color16_高對比16色.png",
    "category": "局部",
    "region": "下軀幹",
    "region_en": "lower_torso",
    "pose_no": 4,
    "pose": "背面",
-   "style": "高對比64色",
-   "style_id": "color64",
+   "style": "高對比16色",
+   "style_id": "color16",
    "width": 2880,
    "height": 3840,
    "mode": "P",
-   "colors": 64,
+   "colors": 16,
    "source_base": "_work/bases/ltorso_p4.jpg",
    "source_width": 864,
    "source_height": 1152,
-   "thumbnail": "thumbnails/ltorso_p4_3_color64_高對比64色.jpg"
+   "thumbnail": "thumbnails/ltorso_p4_3_color16_高對比16色.jpg"
   },
   {
    "file": "局部/05_局部_下軀幹/姿勢4_背面/ltorso_p4_4_photo4k_4K貼面像真.png",
@@ -2488,22 +2488,22 @@
    "thumbnail": "thumbnails/ltorso_p5_2_pencil_鉛筆黑白掃描.jpg"
   },
   {
-   "file": "局部/05_局部_下軀幹/姿勢5_坐姿（木凳）/ltorso_p5_3_color64_高對比64色.png",
+   "file": "局部/05_局部_下軀幹/姿勢5_坐姿（木凳）/ltorso_p5_3_color16_高對比16色.png",
    "category": "局部",
    "region": "下軀幹",
    "region_en": "lower_torso",
    "pose_no": 5,
    "pose": "坐姿（木凳）",
-   "style": "高對比64色",
-   "style_id": "color64",
+   "style": "高對比16色",
+   "style_id": "color16",
    "width": 2880,
    "height": 3840,
    "mode": "P",
-   "colors": 64,
+   "colors": 16,
    "source_base": "_work/bases/ltorso_p5.jpg",
    "source_width": 864,
    "source_height": 1152,
-   "thumbnail": "thumbnails/ltorso_p5_3_color64_高對比64色.jpg"
+   "thumbnail": "thumbnails/ltorso_p5_3_color16_高對比16色.jpg"
   },
   {
    "file": "局部/05_局部_下軀幹/姿勢5_坐姿（木凳）/ltorso_p5_4_photo4k_4K貼面像真.png",
@@ -2560,22 +2560,22 @@
    "thumbnail": "thumbnails/upper_p1_2_pencil_鉛筆黑白掃描.jpg"
   },
   {
-   "file": "半身/06_半身_上半身/姿勢1_正面/upper_p1_3_color64_高對比64色.png",
+   "file": "半身/06_半身_上半身/姿勢1_正面/upper_p1_3_color16_高對比16色.png",
    "category": "半身",
    "region": "上半身",
    "region_en": "upper_body",
    "pose_no": 1,
    "pose": "正面",
-   "style": "高對比64色",
-   "style_id": "color64",
+   "style": "高對比16色",
+   "style_id": "color16",
    "width": 2880,
    "height": 3840,
    "mode": "P",
-   "colors": 64,
+   "colors": 16,
    "source_base": "_work/bases/upper_p1.jpg",
    "source_width": 864,
    "source_height": 1152,
-   "thumbnail": "thumbnails/upper_p1_3_color64_高對比64色.jpg"
+   "thumbnail": "thumbnails/upper_p1_3_color16_高對比16色.jpg"
   },
   {
    "file": "半身/06_半身_上半身/姿勢1_正面/upper_p1_4_photo4k_4K貼面像真.png",
@@ -2632,22 +2632,22 @@
    "thumbnail": "thumbnails/upper_p2_2_pencil_鉛筆黑白掃描.jpg"
   },
   {
-   "file": "半身/06_半身_上半身/姿勢2_四分之三側/upper_p2_3_color64_高對比64色.png",
+   "file": "半身/06_半身_上半身/姿勢2_四分之三側/upper_p2_3_color16_高對比16色.png",
    "category": "半身",
    "region": "上半身",
    "region_en": "upper_body",
    "pose_no": 2,
    "pose": "四分之三側",
-   "style": "高對比64色",
-   "style_id": "color64",
+   "style": "高對比16色",
+   "style_id": "color16",
    "width": 2880,
    "height": 3840,
    "mode": "P",
-   "colors": 63,
+   "colors": 16,
    "source_base": "_work/bases/upper_p2.jpg",
    "source_width": 864,
    "source_height": 1152,
-   "thumbnail": "thumbnails/upper_p2_3_color64_高對比64色.jpg"
+   "thumbnail": "thumbnails/upper_p2_3_color16_高對比16色.jpg"
   },
   {
    "file": "半身/06_半身_上半身/姿勢2_四分之三側/upper_p2_4_photo4k_4K貼面像真.png",
@@ -2704,22 +2704,22 @@
    "thumbnail": "thumbnails/upper_p3_2_pencil_鉛筆黑白掃描.jpg"
   },
   {
-   "file": "半身/06_半身_上半身/姿勢3_側面/upper_p3_3_color64_高對比64色.png",
+   "file": "半身/06_半身_上半身/姿勢3_側面/upper_p3_3_color16_高對比16色.png",
    "category": "半身",
    "region": "上半身",
    "region_en": "upper_body",
    "pose_no": 3,
    "pose": "側面",
-   "style": "高對比64色",
-   "style_id": "color64",
+   "style": "高對比16色",
+   "style_id": "color16",
    "width": 2880,
    "height": 3840,
    "mode": "P",
-   "colors": 64,
+   "colors": 16,
    "source_base": "_work/bases/upper_p3.jpg",
    "source_width": 864,
    "source_height": 1152,
-   "thumbnail": "thumbnails/upper_p3_3_color64_高對比64色.jpg"
+   "thumbnail": "thumbnails/upper_p3_3_color16_高對比16色.jpg"
   },
   {
    "file": "半身/06_半身_上半身/姿勢3_側面/upper_p3_4_photo4k_4K貼面像真.png",
@@ -2776,22 +2776,22 @@
    "thumbnail": "thumbnails/upper_p4_2_pencil_鉛筆黑白掃描.jpg"
   },
   {
-   "file": "半身/06_半身_上半身/姿勢4_雙手交疊於腰前/upper_p4_3_color64_高對比64色.png",
+   "file": "半身/06_半身_上半身/姿勢4_雙手交疊於腰前/upper_p4_3_color16_高對比16色.png",
    "category": "半身",
    "region": "上半身",
    "region_en": "upper_body",
    "pose_no": 4,
    "pose": "雙手交疊於腰前",
-   "style": "高對比64色",
-   "style_id": "color64",
+   "style": "高對比16色",
+   "style_id": "color16",
    "width": 2880,
    "height": 3840,
    "mode": "P",
-   "colors": 64,
+   "colors": 16,
    "source_base": "_work/bases/upper_p4.jpg",
    "source_width": 864,
    "source_height": 1152,
-   "thumbnail": "thumbnails/upper_p4_3_color64_高對比64色.jpg"
+   "thumbnail": "thumbnails/upper_p4_3_color16_高對比16色.jpg"
   },
   {
    "file": "半身/06_半身_上半身/姿勢4_雙手交疊於腰前/upper_p4_4_photo4k_4K貼面像真.png",
@@ -2848,22 +2848,22 @@
    "thumbnail": "thumbnails/upper_p5_2_pencil_鉛筆黑白掃描.jpg"
   },
   {
-   "file": "半身/06_半身_上半身/姿勢5_背面/upper_p5_3_color64_高對比64色.png",
+   "file": "半身/06_半身_上半身/姿勢5_背面/upper_p5_3_color16_高對比16色.png",
    "category": "半身",
    "region": "上半身",
    "region_en": "upper_body",
    "pose_no": 5,
    "pose": "背面",
-   "style": "高對比64色",
-   "style_id": "color64",
+   "style": "高對比16色",
+   "style_id": "color16",
    "width": 2880,
    "height": 3840,
    "mode": "P",
-   "colors": 64,
+   "colors": 16,
    "source_base": "_work/bases/upper_p5.jpg",
    "source_width": 864,
    "source_height": 1152,
-   "thumbnail": "thumbnails/upper_p5_3_color64_高對比64色.jpg"
+   "thumbnail": "thumbnails/upper_p5_3_color16_高對比16色.jpg"
   },
   {
    "file": "半身/06_半身_上半身/姿勢5_背面/upper_p5_4_photo4k_4K貼面像真.png",
@@ -2920,22 +2920,22 @@
    "thumbnail": "thumbnails/lower_p1_2_pencil_鉛筆黑白掃描.jpg"
   },
   {
-   "file": "半身/07_半身_下半身/姿勢1_正面站立/lower_p1_3_color64_高對比64色.png",
+   "file": "半身/07_半身_下半身/姿勢1_正面站立/lower_p1_3_color16_高對比16色.png",
    "category": "半身",
    "region": "下半身",
    "region_en": "lower_body",
    "pose_no": 1,
    "pose": "正面站立",
-   "style": "高對比64色",
-   "style_id": "color64",
+   "style": "高對比16色",
+   "style_id": "color16",
    "width": 2880,
    "height": 3840,
    "mode": "P",
-   "colors": 64,
+   "colors": 16,
    "source_base": "_work/bases/lower_p1.jpg",
    "source_width": 864,
    "source_height": 1152,
-   "thumbnail": "thumbnails/lower_p1_3_color64_高對比64色.jpg"
+   "thumbnail": "thumbnails/lower_p1_3_color16_高對比16色.jpg"
   },
   {
    "file": "半身/07_半身_下半身/姿勢1_正面站立/lower_p1_4_photo4k_4K貼面像真.png",
@@ -2992,22 +2992,22 @@
    "thumbnail": "thumbnails/lower_p2_2_pencil_鉛筆黑白掃描.jpg"
   },
   {
-   "file": "半身/07_半身_下半身/姿勢2_四分之三側站立/lower_p2_3_color64_高對比64色.png",
+   "file": "半身/07_半身_下半身/姿勢2_四分之三側站立/lower_p2_3_color16_高對比16色.png",
    "category": "半身",
    "region": "下半身",
    "region_en": "lower_body",
    "pose_no": 2,
    "pose": "四分之三側站立",
-   "style": "高對比64色",
-   "style_id": "color64",
+   "style": "高對比16色",
+   "style_id": "color16",
    "width": 2880,
    "height": 3840,
    "mode": "P",
-   "colors": 64,
+   "colors": 16,
    "source_base": "_work/bases/lower_p2.jpg",
    "source_width": 864,
    "source_height": 1152,
-   "thumbnail": "thumbnails/lower_p2_3_color64_高對比64色.jpg"
+   "thumbnail": "thumbnails/lower_p2_3_color16_高對比16色.jpg"
   },
   {
    "file": "半身/07_半身_下半身/姿勢2_四分之三側站立/lower_p2_4_photo4k_4K貼面像真.png",
@@ -3064,22 +3064,22 @@
    "thumbnail": "thumbnails/lower_p3_2_pencil_鉛筆黑白掃描.jpg"
   },
   {
-   "file": "半身/07_半身_下半身/姿勢3_側面站立/lower_p3_3_color64_高對比64色.png",
+   "file": "半身/07_半身_下半身/姿勢3_側面站立/lower_p3_3_color16_高對比16色.png",
    "category": "半身",
    "region": "下半身",
    "region_en": "lower_body",
    "pose_no": 3,
    "pose": "側面站立",
-   "style": "高對比64色",
-   "style_id": "color64",
+   "style": "高對比16色",
+   "style_id": "color16",
    "width": 2880,
    "height": 3840,
    "mode": "P",
-   "colors": 64,
+   "colors": 16,
    "source_base": "_work/bases/lower_p3.jpg",
    "source_width": 864,
    "source_height": 1152,
-   "thumbnail": "thumbnails/lower_p3_3_color64_高對比64色.jpg"
+   "thumbnail": "thumbnails/lower_p3_3_color16_高對比16色.jpg"
   },
   {
    "file": "半身/07_半身_下半身/姿勢3_側面站立/lower_p3_4_photo4k_4K貼面像真.png",
@@ -3136,22 +3136,22 @@
    "thumbnail": "thumbnails/lower_p4_2_pencil_鉛筆黑白掃描.jpg"
   },
   {
-   "file": "半身/07_半身_下半身/姿勢4_背面站立/lower_p4_3_color64_高對比64色.png",
+   "file": "半身/07_半身_下半身/姿勢4_背面站立/lower_p4_3_color16_高對比16色.png",
    "category": "半身",
    "region": "下半身",
    "region_en": "lower_body",
    "pose_no": 4,
    "pose": "背面站立",
-   "style": "高對比64色",
-   "style_id": "color64",
+   "style": "高對比16色",
+   "style_id": "color16",
    "width": 2880,
    "height": 3840,
    "mode": "P",
-   "colors": 64,
+   "colors": 16,
    "source_base": "_work/bases/lower_p4.jpg",
    "source_width": 864,
    "source_height": 1152,
-   "thumbnail": "thumbnails/lower_p4_3_color64_高對比64色.jpg"
+   "thumbnail": "thumbnails/lower_p4_3_color16_高對比16色.jpg"
   },
   {
    "file": "半身/07_半身_下半身/姿勢4_背面站立/lower_p4_4_photo4k_4K貼面像真.png",
@@ -3208,22 +3208,22 @@
    "thumbnail": "thumbnails/lower_p5_2_pencil_鉛筆黑白掃描.jpg"
   },
   {
-   "file": "半身/07_半身_下半身/姿勢5_踏步/lower_p5_3_color64_高對比64色.png",
+   "file": "半身/07_半身_下半身/姿勢5_踏步/lower_p5_3_color16_高對比16色.png",
    "category": "半身",
    "region": "下半身",
    "region_en": "lower_body",
    "pose_no": 5,
    "pose": "踏步",
-   "style": "高對比64色",
-   "style_id": "color64",
+   "style": "高對比16色",
+   "style_id": "color16",
    "width": 2880,
    "height": 3840,
    "mode": "P",
-   "colors": 64,
+   "colors": 16,
    "source_base": "_work/bases/lower_p5.jpg",
    "source_width": 864,
    "source_height": 1152,
-   "thumbnail": "thumbnails/lower_p5_3_color64_高對比64色.jpg"
+   "thumbnail": "thumbnails/lower_p5_3_color16_高對比16色.jpg"
   },
   {
    "file": "半身/07_半身_下半身/姿勢5_踏步/lower_p5_4_photo4k_4K貼面像真.png",
@@ -3280,22 +3280,22 @@
    "thumbnail": "thumbnails/full_p1_2_pencil_鉛筆黑白掃描.jpg"
   },
   {
-   "file": "全身/08_全身/姿勢1_正面站立/full_p1_3_color64_高對比64色.png",
+   "file": "全身/08_全身/姿勢1_正面站立/full_p1_3_color16_高對比16色.png",
    "category": "全身",
    "region": "全身",
    "region_en": "full_body",
    "pose_no": 1,
    "pose": "正面站立",
-   "style": "高對比64色",
-   "style_id": "color64",
+   "style": "高對比16色",
+   "style_id": "color16",
    "width": 2160,
    "height": 3840,
    "mode": "P",
-   "colors": 64,
+   "colors": 16,
    "source_base": "_work/bases/full_p1.jpg",
    "source_width": 720,
    "source_height": 1280,
-   "thumbnail": "thumbnails/full_p1_3_color64_高對比64色.jpg"
+   "thumbnail": "thumbnails/full_p1_3_color16_高對比16色.jpg"
   },
   {
    "file": "全身/08_全身/姿勢1_正面站立/full_p1_4_photo4k_4K貼面像真.png",
@@ -3352,22 +3352,22 @@
    "thumbnail": "thumbnails/full_p2_2_pencil_鉛筆黑白掃描.jpg"
   },
   {
-   "file": "全身/08_全身/姿勢2_四分之三側站立/full_p2_3_color64_高對比64色.png",
+   "file": "全身/08_全身/姿勢2_四分之三側站立/full_p2_3_color16_高對比16色.png",
    "category": "全身",
    "region": "全身",
    "region_en": "full_body",
    "pose_no": 2,
    "pose": "四分之三側站立",
-   "style": "高對比64色",
-   "style_id": "color64",
+   "style": "高對比16色",
+   "style_id": "color16",
    "width": 2160,
    "height": 3840,
    "mode": "P",
-   "colors": 64,
+   "colors": 16,
    "source_base": "_work/bases/full_p2.jpg",
    "source_width": 720,
    "source_height": 1280,
-   "thumbnail": "thumbnails/full_p2_3_color64_高對比64色.jpg"
+   "thumbnail": "thumbnails/full_p2_3_color16_高對比16色.jpg"
   },
   {
    "file": "全身/08_全身/姿勢2_四分之三側站立/full_p2_4_photo4k_4K貼面像真.png",
@@ -3424,22 +3424,22 @@
    "thumbnail": "thumbnails/full_p3_2_pencil_鉛筆黑白掃描.jpg"
   },
   {
-   "file": "全身/08_全身/姿勢3_側面站立/full_p3_3_color64_高對比64色.png",
+   "file": "全身/08_全身/姿勢3_側面站立/full_p3_3_color16_高對比16色.png",
    "category": "全身",
    "region": "全身",
    "region_en": "full_body",
    "pose_no": 3,
    "pose": "側面站立",
-   "style": "高對比64色",
-   "style_id": "color64",
+   "style": "高對比16色",
+   "style_id": "color16",
    "width": 2160,
    "height": 3840,
    "mode": "P",
-   "colors": 64,
+   "colors": 16,
    "source_base": "_work/bases/full_p3.jpg",
    "source_width": 720,
    "source_height": 1280,
-   "thumbnail": "thumbnails/full_p3_3_color64_高對比64色.jpg"
+   "thumbnail": "thumbnails/full_p3_3_color16_高對比16色.jpg"
   },
   {
    "file": "全身/08_全身/姿勢3_側面站立/full_p3_4_photo4k_4K貼面像真.png",
@@ -3496,22 +3496,22 @@
    "thumbnail": "thumbnails/full_p4_2_pencil_鉛筆黑白掃描.jpg"
   },
   {
-   "file": "全身/08_全身/姿勢4_背面站立/full_p4_3_color64_高對比64色.png",
+   "file": "全身/08_全身/姿勢4_背面站立/full_p4_3_color16_高對比16色.png",
    "category": "全身",
    "region": "全身",
    "region_en": "full_body",
    "pose_no": 4,
    "pose": "背面站立",
-   "style": "高對比64色",
-   "style_id": "color64",
+   "style": "高對比16色",
+   "style_id": "color16",
    "width": 2160,
    "height": 3840,
    "mode": "P",
-   "colors": 64,
+   "colors": 16,
    "source_base": "_work/bases/full_p4.jpg",
    "source_width": 720,
    "source_height": 1280,
-   "thumbnail": "thumbnails/full_p4_3_color64_高對比64色.jpg"
+   "thumbnail": "thumbnails/full_p4_3_color16_高對比16色.jpg"
   },
   {
    "file": "全身/08_全身/姿勢4_背面站立/full_p4_4_photo4k_4K貼面像真.png",
@@ -3568,22 +3568,22 @@
    "thumbnail": "thumbnails/full_p5_2_pencil_鉛筆黑白掃描.jpg"
   },
   {
-   "file": "全身/08_全身/姿勢5_向前步行/full_p5_3_color64_高對比64色.png",
+   "file": "全身/08_全身/姿勢5_向前步行/full_p5_3_color16_高對比16色.png",
    "category": "全身",
    "region": "全身",
    "region_en": "full_body",
    "pose_no": 5,
    "pose": "向前步行",
-   "style": "高對比64色",
-   "style_id": "color64",
+   "style": "高對比16色",
+   "style_id": "color16",
    "width": 2160,
    "height": 3840,
    "mode": "P",
-   "colors": 64,
+   "colors": 16,
    "source_base": "_work/bases/full_p5.jpg",
    "source_width": 720,
    "source_height": 1280,
-   "thumbnail": "thumbnails/full_p5_3_color64_高對比64色.jpg"
+   "thumbnail": "thumbnails/full_p5_3_color16_高對比16色.jpg"
   },
   {
    "file": "全身/08_全身/姿勢5_向前步行/full_p5_4_photo4k_4K貼面像真.png",
@@ -3640,22 +3640,22 @@
    "thumbnail": "thumbnails/full_p6_2_pencil_鉛筆黑白掃描.jpg"
   },
   {
-   "file": "全身/08_全身/姿勢6_坐姿抬腿（雙腳底朝前）/full_p6_3_color64_高對比64色.png",
+   "file": "全身/08_全身/姿勢6_坐姿抬腿（雙腳底朝前）/full_p6_3_color16_高對比16色.png",
    "category": "全身",
    "region": "全身",
    "region_en": "full_body",
    "pose_no": 6,
    "pose": "坐姿抬腿（雙腳底朝前）",
-   "style": "高對比64色",
-   "style_id": "color64",
+   "style": "高對比16色",
+   "style_id": "color16",
    "width": 2160,
    "height": 3840,
    "mode": "P",
-   "colors": 64,
+   "colors": 16,
    "source_base": "_work/bases/full_p6.jpg",
    "source_width": 720,
    "source_height": 1280,
-   "thumbnail": "thumbnails/full_p6_3_color64_高對比64色.jpg"
+   "thumbnail": "thumbnails/full_p6_3_color16_高對比16色.jpg"
   },
   {
    "file": "全身/08_全身/姿勢6_坐姿抬腿（雙腳底朝前）/full_p6_4_photo4k_4K貼面像真.png",
@@ -3712,22 +3712,22 @@
    "thumbnail": "thumbnails/full_p7_2_pencil_鉛筆黑白掃描.jpg"
   },
   {
-   "file": "全身/08_全身/姿勢7_趴低瞓低（膝屈小腿向上）/full_p7_3_color64_高對比64色.png",
+   "file": "全身/08_全身/姿勢7_趴低瞓低（膝屈小腿向上）/full_p7_3_color16_高對比16色.png",
    "category": "全身",
    "region": "全身",
    "region_en": "full_body",
    "pose_no": 7,
    "pose": "趴低瞓低（膝屈小腿向上）",
-   "style": "高對比64色",
-   "style_id": "color64",
+   "style": "高對比16色",
+   "style_id": "color16",
    "width": 3840,
    "height": 2880,
    "mode": "P",
-   "colors": 64,
+   "colors": 16,
    "source_base": "_work/bases/full_p7.jpg",
    "source_width": 1152,
    "source_height": 864,
-   "thumbnail": "thumbnails/full_p7_3_color64_高對比64色.jpg"
+   "thumbnail": "thumbnails/full_p7_3_color16_高對比16色.jpg"
   },
   {
    "file": "全身/08_全身/姿勢7_趴低瞓低（膝屈小腿向上）/full_p7_4_photo4k_4K貼面像真.png",
